@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/logo.avif" type="*">
+    <title>KAYIM TRUIX</title>
+
+    <!-- Social Media Preview (Open Graph) -->
+    <meta property="og:title" content="KAYIM TRUIX - Lecteur Musique">
+    <meta property="og:description" content="Écoutez les derniers sons de KAYIM sur mon lecteur personnel.">
+    <meta property="og:image" content="images/cover.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="images/cover.jpg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background"></div>
+
+    <div class="player-container">
+        <div class="glass-panel">
+            <div class="cover-wrapper">
+                <div class="cover-glow"></div>
+                <img src="images/cover.jpg" alt="Pochette Album" class="disk-cover" id="cover">
+            </div>
+
+            <div class="song-info">
+                <h2 id="title">Astral Flow</h2>
+                <h3 id="artist">Kyra</h3>
+            </div>
+
+            <audio id="audio" src=""></audio>
+
+            <div class="progress-container">
+                <span id="current-time">0:00</span>
+                <div class="progress-bar-wrapper" id="progress-container">
+                    <div class="progress-bar" id="progress"></div>
+                    <div class="progress-handle"></div>
+                </div>
+                <span id="duration">3:45</span>
+            </div>
+
+            <div class="controls">
+                <button class="control-btn prev" id="prev" title="Précédent">
+                    <i class="fas fa-backward"></i>
+                </button>
+                <button class="control-btn play-pause-btn" id="play" title="Lecture/Pause">
+                    <div class="play-icon-wrapper">
+                        <i class="fas fa-play" id="play-icon"></i>
+                    </div>
+                </button>
+                <button class="control-btn next" id="next" title="Suivant">
+                    <i class="fas fa-forward"></i>
+                </button>
+            </div>
+
+            <ul class="playlist" id="playlist">
+                <!-- Les chansons seront générées ici par le JS -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
